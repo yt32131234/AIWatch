@@ -1,0 +1,15 @@
+{
+  "name": "aiwatch-wechat-bridge",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AIWatch 2 official WeChat ilink bridge (managed child process)",
+  "main": "bridge.mjs",
+  "scripts": {
+    "start": "node bridge.mjs"
+  },
+  "dependencies": {
+    "openclaw": "2026.12.14",
+    "@tencent-weixin/openclaw-weixin": "2.4.10"
+  }
+}

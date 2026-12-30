@@ -1,0 +1,12 @@
+# Install this bundle with DSH's official plugin installer.  The installing
+# agent must set configPath through the official configuration interface;
+# never put a bearer token in this patch or in a package archive.
+- insert:
+    - id: aiwatch-dsh-notify
+      name: '@local/aiwatch-dsh-plugin'
+      config:
+        enabled: true
+        # Replace this example with the absolute path to YOUR AIWatch config.json.
+        configPath: 'C:/Users/your-user/AppData/Local/AIWatch2/config.json'
+        agentId: dsh-main
+        timeoutMs: 1200

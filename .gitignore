@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+*.spec
+
+# Build outputs and installer packages
+build/
+dist/
+release/
+*.exe
+*.msi
+*.zip
+*.7z
+installer/Output/
+
+# Node dependencies (installed with `npm ci`)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local runtime data, logs and browser profiles
+data/
+worktmp/
+awcfg-*/
+logs/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+edge-profile/
+wechat/state/
+
+# Secrets and per-machine configuration
+config.json
+plugin.json
+ui.json
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.token
+
+# Editors and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+

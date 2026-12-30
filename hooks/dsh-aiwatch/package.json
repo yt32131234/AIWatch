@@ -1,0 +1,15 @@
+{
+  "name": "@local/aiwatch-dsh-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Host-only DSH bundle that forwards turn lifecycle events to AIWatch on loopback.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

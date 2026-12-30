@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AIWatch · Quiet Orbit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell" id="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" id="brand-mark"></div>
+        <div>
+          <div class="brand-name">AIWatch</div>
+          <div class="brand-sub">QUIET ORBIT</div>
+        </div>
+      </div>
+      <div class="nav-label">工作台</div>
+      <nav class="nav" id="nav"></nav>
+      <div class="nav-spacer"></div>
+      <div class="side-status" id="side-status"></div>
+      <div class="side-foot">
+        <span id="side-version">v2.0.2</span>
+        <button type="button" id="btn-side-settings" title="设置" aria-label="设置"></button>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar pywebview-drag-region">
+        <div class="crumb" id="crumb"></div>
+        <div class="win-actions">
+          <button class="top-pause" id="btn-pause" type="button"></button>
+          <div class="top-status" id="top-status"></div>
+          <button class="win-btn" id="win-min" type="button" title="最小化" aria-label="最小化"></button>
+          <button class="win-btn" id="win-max" type="button" title="最大化 / 还原" aria-label="最大化"></button>
+          <button class="win-btn close" id="win-close" type="button" title="收起到托盘" aria-label="收起到托盘"></button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toast-root"></div>
+  <div id="modal-root"></div>
+  <script src="app.js"></script>
+</body>
+</html>

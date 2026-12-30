@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "agentId": "dsh-main",
+    "configPath": "C:\\Users\\your-user\\AppData\\Local\\AIWatch2\\config.json",
+  "timeoutMs": 1200
+}

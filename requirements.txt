@@ -1,0 +1,12 @@
+# 运行期依赖（真实打包 / 日常运行都需要）
+psutil>=5.9
+requests>=2.31
+pywin32>=306 ; sys_platform == "win32"
+Pillow>=10.0
+pystray>=0.19.1 ; sys_platform == "win32"
+
+# 可选：更稳的智能体窗口识别（UIA 标题探测）。缺失时自动降级为纯进程/窗口名匹配。
+uiautomation>=2.0.20 ; sys_platform == "win32"
+
+# 微信扫码登录二维码渲染
+qrcode>=7.4
